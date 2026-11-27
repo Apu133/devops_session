@@ -1,0 +1,25 @@
+There are following files:
+* projectName.txt: Here keep only 1 line and that should be the project name you want for your project
+
+* fileName.txt: Here keep file names like .html and .css only
+
+Note: Make sure that on the directory where script file sits you have .html, .css and server.js files present. Also make sure that the name you have
+provided on the fileName.txt matches with the file name that resides in the script directory.
+
+* port.txt: Here keep only 1 line and that line should only contain the port number you want for the server to be exposed on.
+
+
+Note: Before running the script make sure that it has executable permission.
+
+If you have pictures or photos store them on ./$projectName/public/images/ directory. You have to manually move them on that directory.
+
+
+-----------------------To start the server------------------------
+To start the server go inside the project directory, there you will find startSerever.sh
+Run that script and you will get its address info where it is running.
+
+Note: If it is running inside EC2 instance, get its public address and write the link as this: http://{ec2-address}:{port}
+here {ec2-address}: ec2 public ip
+here {port} : on port the express service is exposed at
+
+Have fun, ENJOY!
