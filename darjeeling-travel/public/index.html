@@ -30,40 +30,45 @@
     <h2>Top Travel Destinations</h2>
     <div class="cards">
 
-      <article class="card tiger-hill">
+      <a class="card tiger-hill" href="destinations/tiger-hill.html">
         <div class="card-overlay">
           <h3>Tiger Hill</h3>
           <p>Watch the sun rise over Kanchenjunga and, on clear days, Mount Everest.</p>
+          <span class="more">Read more</span>
         </div>
-      </article>
+      </a>
 
-      <article class="card tea-garden">
+      <a class="card tea-garden" href="destinations/tea-garden.html">
         <div class="card-overlay">
           <h3>Happy Valley Tea Estate</h3>
           <p>Walk through green tea terraces and taste fresh Darjeeling tea.</p>
+          <span class="more">Read more</span>
         </div>
-      </article>
+      </a>
 
-      <article class="card batasia-loop">
+      <a class="card batasia-loop" href="destinations/batasia-loop.html">
         <div class="card-overlay">
           <h3>Batasia Loop</h3>
           <p>See the toy train loop around a garden with views of the snowy peaks.</p>
+          <span class="more">Read more</span>
         </div>
-      </article>
+      </a>
 
-      <article class="card toy-train">
-        <div class="card-overlay">
-          <h3>Darjeeling Toy Train</h3>
-          <p>Ride the UNESCO World Heritage steam railway through the hills and tea gardens.</p>
-        </div>
-      </article>
-
-      <article class="card ghoom">
+      <a class="card ghoom" href="destinations/ghoom.html">
         <div class="card-overlay">
           <h3>Ghoom Monastery</h3>
           <p>Visit a peaceful Tibetan Buddhist monastery near the highest railway station.</p>
+          <span class="more">Read more</span>
         </div>
-      </article>
+      </a>
+
+      <a class="card toy-train" href="destinations/toy-train.html">
+        <div class="card-overlay">
+          <h3>Darjeeling Toy Train</h3>
+          <p>Ride the UNESCO World Heritage steam railway through the hills and tea gardens.</p>
+          <span class="more">Read more</span>
+        </div>
+      </a>
 
     </div>
   </section>
@@ -92,6 +97,19 @@
   <footer id="contact" class="footer">
     <p>Plan your trip to Darjeeling | Made with Node.js and Express</p>
   </footer>
+
+    <!-- Photo viewer -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">&#10094;</button>
+    <figure>
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <script src="gallery.js"></script>
 
 </body>
 </html>
